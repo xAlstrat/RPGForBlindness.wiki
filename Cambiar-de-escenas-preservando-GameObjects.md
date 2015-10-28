@@ -14,3 +14,7 @@ Para cambiar de escenas se utiliza la clase estática _**SceneLoader**_. Esta no
 `SceneLoader.GetInstance().load("Nombre_Escena");`
 
 Notar que la función _**load**_ recibe un string, y por tanto puede viajar a cualquier escena que se le especifique, incluso si no está en la lista _Persistent Scenes_.
+
+Adicionalmente, si se quiere cargar una escena forzando que se destruyan todos los gameObjects, incluso los persistentes, debe utilizarse la función _**cleanLoad**_.
+
+`SceneLoader.GetInstance().cleanLoad("Nombre_Escena");`
