@@ -1,4 +1,4 @@
-## Cambiar de escenas preservando el estado al volver a la escena
+### Cambiar de escenas preservando el estado al volver a la escena
 
 Para cambiar de escenas se utiliza la clase estática SceneLoader. Esta nos permite definir los GameObjects que deben ser preservados al volver a la escena de la cuál de salió.
 
