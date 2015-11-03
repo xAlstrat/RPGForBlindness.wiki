@@ -1,3 +1,5 @@
+Los objetos que serán opcionales los ponemos si alcanzamos, (lo mismo con los super poderes).
+
 El jugador partirá con 15 Puntos de vida, y ganar un combate le dará 5 puntos de vida +1 por cada 3 cuentas que posea.
 
 (Las Reglas del combate están explicadas en el grupo de Facebook).
