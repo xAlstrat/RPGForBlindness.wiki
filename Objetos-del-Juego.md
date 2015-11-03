@@ -16,7 +16,7 @@ Objetos del Juego:
  - Aliento de Sílfide: Mejora en 1 punto la cara de viento.
  - Lágrimas de Sirena: Mejora en 1 punto la cara de agua.
  - Escama de Basilisco: Mejora en 1 punto la cara de tierra.
- - Mota de Plasma: Mejora en 1 punto la cara de Trueno.
+ - Semilla de Mandragora: Mejora en 1 punto la cara de naturaleza.
  - Cristal de Amatista: Mejora en 1 punto la cara de Arcana.
  - Semilla Arcoiris (Opcional): Mejora en un punto cualquier cara del cubo.
 
