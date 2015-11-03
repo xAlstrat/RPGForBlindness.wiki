@@ -1,3 +1,9 @@
+El jugador partirá con 15 Puntos de vida, y ganar un combate le dará 5 puntos de vida +1 por cada 3 cuentas que posea.
+
+(Las Reglas del combate están explicadas en el grupo de Facebook).
+
+Las trampas serán muerte instantánea.
+
 Objetos del Juego:
 
 - Poción de vida : Recupera 10 puntos de vida, más un punto de vida por cuenta mágica recogida en el juego
