@@ -20,12 +20,12 @@ Objetos del Juego:
 
 La idea es que un cofre contenga 4 de estas cuentas, y que matar un monstruo de una cuenta o Poción al azar
 
-- Objetos especiales: Son los objetos necesarios para armar lso objetos que se entregarán a lso personajes
+- Objetos especiales: Son los objetos necesarios para armar los objetos que se entregarán a lso personajes
  - Parte A:
    - Saco de la arena más fina.
    - Fragmento de piedra filosofal incompleta.
  - Parte B:
-   - Bolsita con trastos metálicos dentados
+   - Bolsita con trastos metálicos dentados.
    - Agujas con punta de flecha.
 
 Los objetos especiales estarán en un cofre particular de los pisos 6 y 7.
