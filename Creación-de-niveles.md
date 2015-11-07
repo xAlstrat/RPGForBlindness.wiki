@@ -26,6 +26,13 @@ Cada entidad posee un carácter asociado:
 * Trampa: X
 * Cuarto geométrico: G
 
+También hay una lista de entidades señales, que son celdas transitables que emiten sonidos al pasar sobre ellas:
+* Separación de caminos: Índica que el camino por el cual va el jugador tiene más de una opción a seguir. Caracter - (guión).
+* Condicional Left: Señala que ir a la izquierda en la escena de pasillos es el camino correcto. Caracter 'l'.
+* Condicional Right: Lo mismo. Caracter 'r';
+* Condicional Up: Lo mismo. Caracter 'u'.
+* Condicional Down: Lo mismo. Caracter 'd'.
+
 La posición de partida del jugador necesariamente debe ser un pasillo sin ninguna entidad.
 
 ### 3. Orientación de entidades
@@ -42,14 +49,14 @@ Para definir el nivel 1:
 			levelData.hallData = new string[]{
 				"       #D##",
 				" ##### # ##",
-				" #####    D",
+				" #####  - D",
 				" ##########",
 				" ## M  ####",
 				" ## ## ##X#",
 				" ##T## ## #",
-				" #####    #",
+				" #####-   #",
 				" ##### ####",
-				"       ####",
+				"   -   ####",
 				"### #######",
 				"### #######",
 				"### #######"
